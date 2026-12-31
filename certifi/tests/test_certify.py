@@ -9,8 +9,9 @@ import certifi
 # Roots that were removed from Mozilla's trust store and must not be trusted
 # by certifi, keyed by subject common name and mapped to the SHA-256
 # fingerprint of the DER-encoded certificate.
-# See https://nvd.nist.gov/vuln/detail/CVE-2023-37920 (e-Tugra) and
-# https://nvd.nist.gov/vuln/detail/CVE-2024-39689 (GLOBALTRUST).
+# See https://nvd.nist.gov/vuln/detail/CVE-2023-37920 (e-Tugra),
+# https://nvd.nist.gov/vuln/detail/CVE-2024-39689 (GLOBALTRUST) and
+# https://nvd.nist.gov/vuln/detail/CVE-2026-144304 (emSign ECC Root CA - G3).
 DISTRUSTED_ROOTS = {
     "E-Tugra Certification Authority": (
         "b0bfd52bb0d7d9bd92bf5d4dc13da255c02c542f378365ea893911f55e55f23c"
@@ -26,6 +27,9 @@ DISTRUSTED_ROOTS = {
     ),
     "GLOBALTRUST 2020": (
         "9a296a5182d1d451a2e37f439b74daafa267523329f90f9a0d2007c334e23c9a"
+    ),
+    "emSign ECC Root CA - G3": (
+        "86a1ecba089c4a8d3bbe2734c612ba341d813e043cf9e8a862cd5c57a36bbe6b"
     ),
 }
 
